@@ -1,0 +1,21 @@
+Under Input Protection, write it like this:
+
+Guitar cable connects to the 6.35 mm mono TS female jack.
+Sleeve of the mono TS jack connects to GND.
+Tip of the mono TS jack connects to one side of a 1 MΩ resistor.
+The other side of that 1 MΩ resistor connects to GND. This is the input pulldown resistor.
+The Tip of the mono TS jack also connects to one side of a 33 kΩ resistor.
+The other side of the 33 kΩ resistor becomes the protected input node.
+The protected input node connects to the anode of a 1N4148 diode.
+The cathode of that diode connects to +VPRE.
+The protected input node also connects to the cathode of another 1N4148 diode.
+The anode of that diode connects to GND.
+The protected input node then connects to one side of a 220 nF film capacitor.
+The other side of the 220 nF capacitor becomes the U1B input node.
+The U1B input node connects to one side of a 1 MΩ resistor.
+The other side of that 1 MΩ resistor connects to VREF.
+The U1B input node connects to one side of a 100 pF capacitor.
+The other side of that 100 pF capacitor connects to VREF.
+The U1B input node connects to U1B non-inverting input, pin 5 of the TL084CN.
+U1B output, pin 7, connects directly to U1B inverting input, pin 6. This makes U1B a voltage follower/buffer.
+U1B output, pin 7, then becomes the signal that goes to the next stage, the U1C Gain stage.
