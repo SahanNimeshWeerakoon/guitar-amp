@@ -21,9 +21,9 @@ U1/U2: TL084CN. U1A buffers VREF; U2D unused/terminated. Planned external 19 V p
 - Update `Diary.md` after meaningful work: Sri Lanka date, changes, measured results, unresolved items, resume point. Keep this file compact; put session history in diary.
 - At session start, read latest diary entry; update the checkpoint below when state changes.
 
-## Current checkpoint (2026-12-07)
+## Current checkpoint (2026-12-08)
 Stage 1 NOT validated; all stages uncompleted. Temporary source is original ESP32 DevKit V1, USB-powered, Arduino IDE sketch uploaded. GPIO25 DAC generates nominal 100 Hz sine: 100 samples/period, 100 µs/sample, codes 128 ±32. User measured GPIO25→ESP GND: 1.62 V DC, 0.27 V AC. Multimeter only (model unknown); waveform/frequency not scope-verified. Sketch supplied in chat; no saved ESP32 sketch confirmed.
-ESP remains disconnected from amp. NEXT: inventory available R/C; design attenuation + DC blocking, measure conditioned source; confirm Stage 1 assembly, +VPRE and VREF before injection. Discussed 4.5 V VREF was hypothetical, not measured. Final test uses actual guitar/cable.
+ESP remains disconnected from amp. Conditioner assembled: GPIO25 → 220 nF → 33 kΩ → OUT; 10 kΩ from OUT to ESP GND. User measured OUT→ESP GND: 0 V DC, 0.058 V AC; source-conditioning multimeter checkpoint passed. Waveform/frequency remain unverified. NEXT: confirm Stage 1 assembly, +VPRE and VREF before injection. Discussed 4.5 V VREF was hypothetical, not measured. Final test uses actual guitar/cable.
 
 ## File map / trust
 - `Schematic Diagram.jpg`: overall diagram; NOT verified wiring authority. Drawing/text discrepancies exist; inspect current stage before building.

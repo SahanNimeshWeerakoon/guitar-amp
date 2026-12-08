@@ -2,6 +2,15 @@
 
 Dates use Sri Lanka local time. Entries record completed work, reported measurements, and where to resume. A successful upload or voltage reading does not by itself mark an amplifier stage complete.
 
+## 2026-12-08 — Signal conditioner parts confirmed
+
+- User confirmed spare 33 kΩ, 10 kΩ and 220 nF non-polar components after schematic review.
+- Proposed isolated test circuit: GPIO25 → 220 nF → 33 kΩ → OUT; 10 kΩ from OUT to ESP32 GND. Capacitor blocks DAC DC; resistors attenuate AC.
+- Before wiring, unplug ESP32 USB; keep amplifier disconnected. After powering the source, measure OUT relative to ESP GND. Expected near 0 V DC after settling and approximately 0.06 V AC (estimate from prior 0.27 V AC source reading, nominal 100 Hz). Meter resolution/accuracy unconfirmed.
+- Checkpoint: DC near zero and AC roughly 0.05–0.08 V; report readings for review. Low/zero AC reading requires checking meter range/resolution before concluding circuit failure.
+- User subsequently reported assembled conditioner OUT relative to ESP GND: **0 V DC and 0.058 V AC**. This passes the source-conditioning multimeter checkpoint. Expected divider-only AC: 0.27 × 10/(33+10) ≈ 0.063 V; capacitor adds slight attenuation at nominal 100 Hz. Component tolerance and meter uncertainty remain; waveform/frequency not verified.
+- All amplifier stages remain unvalidated. Keep ESP disconnected from amplifier; resume by confirming Stage 1 assembly, +VPRE and VREF before injection.
+
 ## 2026-12-06 — Stage 1 test-signal preparation
 
 ### Objective
