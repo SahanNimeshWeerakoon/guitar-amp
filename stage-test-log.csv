@@ -1,0 +1,11 @@
+Stage,Name,Status,Acceptance outline,Measured result,Notes
+1,Input protection and U1B buffer,NOT TESTED,"Power and VREF verified; at 1 kHz and 100 mVpp jack input expect approximately 97 mVpp at pin 7 centered on VREF; clean non-inverted pluck",,"Provisional AC tolerance 90-105 mVpp; VREF and DC tolerances depend on confirmed supply; do not inject fault voltages from laptop"
+2,U1C gain,NOT TESTED,"Verify bias and clean small-signal gain approximately 2 to 12 as Gain varies",,"Review wiring and set low enough input to avoid saturation before test"
+3,U1D drive and soft clipping,NOT TESTED,"Verify small-signal gain and repeatable asymmetric feedback clipping as Drive/input rises",,"Resolve drawing versus written feedback connections before defining thresholds"
+4,3-band FMV tone stack,NOT TESTED,"Measure loaded frequency response at agreed pot settings and verify each control",,"Passive insertion loss is expected; verify pot lugs and loading"
+5,U2A recovery amplifier,NOT TESTED,"Verify post-coupling input bias and clean gain approximately 8.5",,"Drawing places bias resistor on wrong side of input coupling capacitor"
+6,Volume and Bright,NOT TESTED,"Verify volume range and greater treble transmission at reduced volume with Bright on",,"Drawing appears to bypass capacitor with switch; confirm series switch plus 680 pF branch"
+7,U2B Presence,NOT TESTED,"Verify near-unity low-frequency gain and adjustable high-frequency boost",,"Resolve 100 nF in drawing versus 10 nF in Steps.md before defining response"
+8,Master volume and U2C buffer,NOT TESTED,"Verify attenuation range and unity-gain buffer centered on VREF",,"Correct feedback: pin 8 output to pin 9 inverting input; drawing incorrectly shows connection to input node"
+9,NE5532 headphone driver,NOT TESTED,"Test with dummy loads; verify gain under load and low output DC before headphones",,"Confirm supply and headphone impedance; both channels carry mono"
+10,TPA3116D2 and speaker,NOT TESTED,"Verify exact module wiring; test dummy load power and clipping before speaker/full-system test",,"BTL speaker outputs must not connect to ground; use appropriate differential measurement"
