@@ -1,0 +1,24 @@
+Use case: scientific-educational / product-mockup.
+Create a clear photorealistic overhead electronics placement CONCEPT for a DIY guitar amplifier, with a large clearly highlighted reference-buffer location. The user only needs to know where to reserve room on perfboard, not a validated circuit or soldering route.
+
+Landscape composition, white/light grey workbench, one horizontal rectangular brown copper-pad perfboard seen straight from above, fully in frame. Neat realistic through-hole resistors, green film capacitors, electrolytics, tidy insulated jumper wires. Show a plausible completed-looking preamp component arrangement, but make clear it is an illustration and not a verified build. The board has exactly two black DIP-14 TL084 ICs, U1 at the left quarter and U2 at the right-of-centre, both vertical with semicircular notches at TOP. One smaller black DIP-8 NE5532 near the far right. Other small components are grouped logically with generous room; do not imply precise circuit routing from the visible wires.
+
+MOST IMPORTANT: on the LEFT quarter, U1 is the first TL084, near the guitar-input jack. Its first three pins are on its UPPER-LEFT edge. The U1A reference buffer is INSIDE this IC, not a separate IC. Place TWO matching through-hole divider resistors close beside that upper-left edge, just to the left of U1's upper half, sharing a small local midpoint connection. Put a translucent green rounded highlight around these two resistors AND the top-left portion of U1. A bold green leader points to this highlighted spot. Prominent clear label: "REFERENCE AREA" and underneath "Two divider resistors + U1A inside U1". Include an unobtrusive small "notch" indicator at the top of U1. Both resistors can be captioned "matched pair"; no colored polarity inference.
+
+The full board should show space logically allocated from left to right:
+1. Left edge: offboard mono guitar input jack, adjacent input-protection parts near U1.
+2. U1 area: input buffer, gain and drive circuitry near the first IC, reference divider next to its upper-left pins.
+3. Centre: passive tone-stack parts.
+4. U2 area: recovery, volume/bright, presence and master-buffer circuitry.
+5. Right edge: NE5532 headphone driver, offboard headphone jack.
+6. Bottom-right, OUTSIDE and physically separated from main perfboard: a small TPA3116 module with heatsink, labelled "Power module — separate", and a speaker connection shown only as a labelled terminal (no routing schematic).
+Show panel controls outside the perfboard along the upper edge, connected by a restrained wiring harness. They are illustrative, with grouped labels "Gain / Drive", "Tone", "Volume / Presence / Master"; not giant controls taking up the board. Supply filtering at lower-right board edge, away from guitar input.
+No ESP32, no USB board, no breadboard: the ESP32 test source is not part of the finished amplifier.
+
+Simple readable exterior callout labels: "Guitar input", "U1: input / gain / drive", "Tone stack", "U2: recovery / presence / master", "Headphones", "Power module — separate".
+Make the green REFERENCE AREA callout the dominant annotation. Avoid crowded fine text and avoid invented pin-numbered wiring, circuit traces, perfboard row numbers or hole coordinates. This is a useful physical space-planning photograph-style concept, not a circuit diagram.
+
+Top title EXACT: "PROPOSED PERFBOARD PLACEMENT"
+Subtitle EXACT: "Reference buffer highlighted in green"
+Bottom caption EXACT: "Placement illustration only — not a soldering map"
+No claims of tested, completed, approved or final wiring. No exact board dimensions. Crisp component realism, excellent clear light, restrained professional educational graphic overlays, sharp enough to distinguish ICs and resistor bodies.
